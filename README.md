@@ -2,6 +2,8 @@
 
 ### Apaixonado pelo mundo dos dados
 
+- Busco uma vaga de estágio na área de análise de dados
+
 - 🌱 I'm currently learning **Python, SQL, Estatística**
 
 - 💬 Ask me about **Power BI, Google Sheets, Python, SQL**
